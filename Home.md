@@ -29,5 +29,4 @@ The data analysis for these projects will be primarily lead by PhD students and 
 * To review our statistical methods and approach prior to and during the analysis.         
 * Related to above, to direct our questions as they arise regarding the statistical analysis of the metabolomics data.
 * To act as a liason with the Metabolomics Core and Clinical Biomarkers laboratory at Emory for issues including, but not limited to: sample processing during the LC-MS protocol, data extraction during apLCMS and xmsAnalyzer, and best practices for utilizing the metabolomics bioinformatics software/R packages developed at Emory (and elsewhere if needed).
-*  
  
